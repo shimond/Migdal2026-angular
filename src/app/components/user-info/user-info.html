@@ -1,0 +1,14 @@
+        <div class="card-body">
+          <p class="card-field">
+            <span class="label">Age:</span>
+            <span class="value" [class.young]="isYoung()">{{ person().age }} years</span>
+          </p>
+          <p class="card-field">
+            <span class="label">Email:</span>
+            <span class="value">{{ person().email }}</span>
+          </p>
+          <p class="card-field">
+            <span class="label">Gender:</span>
+            <span class="value">{{ person().gender }}</span>
+          </p>
+        </div>

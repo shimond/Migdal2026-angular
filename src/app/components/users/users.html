@@ -1,0 +1,18 @@
+@if (state.isBusy()) {
+  <div class="loading">
+    <p>Loading people...</p>
+  </div>
+} @else {
+    <button (click)="state.addPerson()">Add person</button>
+  <div class="cards-container">
+    @for (person of state.people(); track person.id) {
+      <div class="card" (click)="state.setSelectedPerson(person.id)">
+        <div class="card-header">
+          <h3 class="card-title">{{ person.name }}</h3>
+          <span class="card-id">#{{ person.id }}</span>
+        </div>
+        <app-user-info [person]="person"></app-user-info>
+    </div>
+    }
+  </div>
+}
